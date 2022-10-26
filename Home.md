@@ -1,1 +1,1 @@
-Welcome to the Chitchatter wiki!
+Welcome to the Chitchatter wiki! Check out the list of [Community Room](https://github.com/jeremyckahn/chitchatter/wiki/Chitchatter-Community-Rooms) to connect to others and start chatting.
