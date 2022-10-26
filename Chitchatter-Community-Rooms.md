@@ -1,0 +1,8 @@
+In addition to using Chitchatter for private conversations, you can also use it to discuss specific topics with others. All you need is a room name and you can connect instantly! This is a list of official community rooms that you can discuss various topics.
+
+If you'd like to add another room to this list, please [open a ticket](https://github.com/jeremyckahn/chitchatter/issues/new)!
+
+- Politics: https://chitchatter.im/public/politics
+- Technology: https://chitchatter.im/public/technology
+- Food: https://chitchatter.im/public/food
+- Video games: https://chitchatter.im/public/video-games
