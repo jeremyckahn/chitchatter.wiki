@@ -2,7 +2,12 @@ In addition to using Chitchatter for private conversations, you can also use it 
 
 If you'd like to add another room to this list, please [open a ticket](https://github.com/jeremyckahn/chitchatter/issues/new?assignees=jeremyckahn&labels=room+request&template=room-request.yml&title=%5BCommunity+Room+Request%5D%3A+)!
 
-- Politics: https://chitchatter.im/public/politics
-- Technology: https://chitchatter.im/public/technology
+- Politics
+  - US Politics: https://chitchatter.im/public/us-politics
+  - Global Politics: https://chitchatter.im/public/global-politics
+- Technology
+  - Software: https://chitchatter.im/public/software
+  - Hardware https://chitchatter.im/public/hardware
+  - Hacking https://chitchatter.im/public/hacking
 - Food: https://chitchatter.im/public/food
 - Video games: https://chitchatter.im/public/video-games
