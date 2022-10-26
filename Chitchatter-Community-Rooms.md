@@ -5,6 +5,10 @@ If you'd like to add another room to this list, please [open a ticket](https://g
 - Politics
   - US Politics: https://chitchatter.im/public/us-politics
   - Global Politics: https://chitchatter.im/public/global-politics
+- News
+  - Financial News: https://chitchatter.im/public/financial-news
+  - US News: https://chitchatter.im/public/us-news
+  - Global News: https://chitchatter.im/public/global-news
 - Technology
   - Software: https://chitchatter.im/public/software
   - Hardware https://chitchatter.im/public/hardware
