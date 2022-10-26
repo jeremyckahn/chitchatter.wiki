@@ -1,4 +1,4 @@
-In addition to using Chitchatter for private conversations, you can also use it to discuss specific topics with others. All you need is a room name and you can connect instantly! This is a list of official community rooms that you can discuss various topics.
+In addition to using Chitchatter for private conversations, you can also use it to anonymously discuss specific topics with others. All you need is a room name and you can connect instantly! This is a list of official community rooms that you can discuss various topics in.
 
 If you'd like to add another room to this list, please [open a ticket](https://github.com/jeremyckahn/chitchatter/issues/new?assignees=jeremyckahn&labels=room+request&template=room-request.yml&title=%5BCommunity+Room+Request%5D%3A+)!
 
