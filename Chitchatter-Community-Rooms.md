@@ -15,3 +15,7 @@ If you'd like to add another room to this list, please [open a ticket](https://g
   - Hacking https://chitchatter.im/public/hacking
 - Food: https://chitchatter.im/public/food
 - Video games: https://chitchatter.im/public/video-games
+- Music: https://chitchatter.im/public/music
+- Chitchatter:
+  - Meta community room for Chitchatter users: https://chitchatter.im/public/chitchatter
+  - Chitchatter development: https://chitchatter.im/public/chitchatter-dev
