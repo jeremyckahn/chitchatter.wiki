@@ -13,6 +13,9 @@ If you'd like to add another room to this list, please [open a ticket](https://g
   - Software: https://chitchatter.im/public/software
   - Hardware https://chitchatter.im/public/hardware
   - Hacking https://chitchatter.im/public/hacking
+  - Operating systems: https://chitchatter.im/public/os
+  - Computers: https://chitchatter.im/public/computers
+  - Movies: https://chitchatter.im/public/movies
 - Food: https://chitchatter.im/public/food
 - Video games: https://chitchatter.im/public/video-games
 - Music: https://chitchatter.im/public/music
