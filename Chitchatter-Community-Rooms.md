@@ -15,10 +15,11 @@ If you'd like to add another room to this list, please [open a ticket](https://g
   - Hacking https://chitchatter.im/public/hacking
   - Operating systems: https://chitchatter.im/public/os
   - Computers: https://chitchatter.im/public/computers
+  - Video games: https://chitchatter.im/public/video-games
+- Culture
+  - Food: https://chitchatter.im/public/food
+  - Music: https://chitchatter.im/public/music
   - Movies: https://chitchatter.im/public/movies
-- Food: https://chitchatter.im/public/food
-- Video games: https://chitchatter.im/public/video-games
-- Music: https://chitchatter.im/public/music
 - Chitchatter:
   - Meta community room for Chitchatter users: https://chitchatter.im/public/chitchatter
   - Chitchatter development: https://chitchatter.im/public/chitchatter-dev
