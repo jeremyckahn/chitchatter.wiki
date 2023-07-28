@@ -16,6 +16,8 @@ If you'd like to add another room to this list, please [open a ticket](https://g
   - Operating systems: https://chitchatter.im/public/os
   - Computers: https://chitchatter.im/public/computers
   - Video games: https://chitchatter.im/public/video-games
+  - Linux: https://chitchatter.im/public/Linux
+    - Kali Linux: https://chitchatter.im/public/Kali%20Linux
 - Culture
   - Food: https://chitchatter.im/public/food
   - Music: https://chitchatter.im/public/music
